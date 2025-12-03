@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Earth Tone Warm Palette - Primary Colors -->
+    <color name="primary">#8B7355</color> <!-- Warm Brown -->
+    <color name="primary_dark">#6B5844</color> <!-- Deep Earth Brown -->
+    <color name="primary_light">#A69080</color> <!-- Light Tan -->
+
+    <!-- Accent Colors -->
+    <color name="accent">#C07855</color> <!-- Terracotta -->
+    <color name="accent_light">#D4967C</color> <!-- Light Terracotta -->
+
+    <!-- Secondary Colors -->
+    <color name="secondary">#8B9B7A</color> <!-- Sage/Olive Green -->
+    <color name="secondary_light">#A8B899</color> <!-- Light Sage -->
+    <color name="secondary_dark">#6B7A5A</color> <!-- Deep Olive -->
+
+    <!-- Neutral/Background Colors -->
+    <color name="background">#FAF8F5</color> <!-- Warm Off-White -->
+    <color name="surface">#FFFFFF</color> <!-- Pure White -->
+    <color name="surface_variant">#F5F1ED</color> <!-- Warm Light Gray -->
+
+    <!-- Text Colors -->
+    <color name="text_primary">#3E3530</color> <!-- Dark Brown -->
+    <color name="text_secondary">#78685D</color> <!-- Medium Brown -->
+    <color name="text_hint">#A89B91</color> <!-- Light Brown/Gray -->
+
+    <!-- Semantic Colors -->
+    <color name="success">#7BA05B</color> <!-- Natural Green -->
+    <color name="warning">#D4A05C</color> <!-- Amber/Gold -->
+    <color name="error">#C86B5A</color> <!-- Muted Red -->
+    <color name="info">#7A92A8</color> <!-- Muted Blue -->
+
+    <!-- Difficulty Level Colors -->
+    <color name="difficulty_easy">#7BA05B</color> <!-- Green -->
+    <color name="difficulty_medium">#D4A05C</color> <!-- Amber -->
+    <color name="difficulty_hard">#C86B5A</color> <!-- Red -->
+
+    <!-- Border & Divider Colors -->
+    <color name="border">#E0D5CC</color> <!-- Warm Border -->
+    <color name="divider">#E8E0D8</color> <!-- Subtle Divider -->
+
+    <!-- Standard Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Overlay Colors -->
+    <color name="overlay_light">#08000000</color> <!-- 3% black -->
+    <color name="overlay_medium">#14000000</color> <!-- 8% black -->
+    <color name="overlay_dark">#29000000</color> <!-- 16% black -->
+
+    <!-- Icon Colors -->
+    <color name="icon_default">@color/text_secondary</color>
+    <color name="icon_active">@color/primary</color>
+    <color name="icon_disabled">@color/text_hint</color>
+
+    <!-- Legacy colors (for backward compatibility with night theme) -->
+    <color name="purple_200">@color/primary_light</color>
+    <color name="purple_500">@color/primary</color>
+    <color name="purple_700">@color/primary_dark</color>
+    <color name="teal_200">@color/secondary_light</color>
+    <color name="teal_700">@color/secondary_dark</color>
+</resources>

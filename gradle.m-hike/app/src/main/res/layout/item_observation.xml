@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="@dimen/spacing_md"
+    android:gravity="center_vertical">
+
+    <!-- Photo Thumbnail Container -->
+    <FrameLayout
+        android:id="@+id/thumbnailContainer"
+        android:layout_width="@dimen/photo_thumbnail_size"
+        android:layout_height="@dimen/photo_thumbnail_size"
+        android:layout_marginEnd="@dimen/spacing_md">
+
+        <!-- Actual Photo (hidden if no photo) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/photoCard"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:cardCornerRadius="@dimen/photo_thumbnail_corner_radius"
+            app:cardElevation="0dp"
+            app:strokeWidth="@dimen/border_width"
+            app:strokeColor="@color/divider"
+            android:visibility="gone">
+
+            <ImageView
+                android:id="@+id/observationThumbnail"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:contentDescription="Observation thumbnail" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Placeholder Icon (shown when no photo) -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/placeholderCard"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:cardCornerRadius="@dimen/photo_thumbnail_corner_radius"
+            app:cardElevation="0dp"
+            app:strokeWidth="@dimen/border_width"
+            app:strokeColor="@color/divider"
+            app:cardBackgroundColor="@color/surface_variant"
+            android:visibility="visible">
+
+            <ImageView
+                android:layout_width="@dimen/icon_size_large"
+                android:layout_height="@dimen/icon_size_large"
+                android:layout_gravity="center"
+                android:src="@android:drawable/ic_menu_gallery"
+                android:tint="@color/icon_disabled"
+                android:contentDescription="No photo" />
+        </com.google.android.material.card.MaterialCardView>
+    </FrameLayout>
+
+    <!-- Content Container -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/observationText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAppearance="@style/TextAppearance.MHike.Body1"
+            android:textStyle="bold"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/observationTimestamp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.MHike.Caption"
+            android:textColor="@color/text_secondary"
+            android:maxLines="1"
+            android:ellipsize="end" />
+
+        <TextView
+            android:id="@+id/observationComments"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textAppearance="@style/TextAppearance.MHike.Body2"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:visibility="gone" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_marginTop="?attr/actionBarSize"
+    android:fitsSystemWindows="true"
+    android:padding="@dimen/screen_padding">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnAddObservation"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/button_height"
+        android:layout_marginBottom="@dimen/spacing_md"
+        style="@style/Widget.MHike.Button.Accent"
+        android:text="Add"
+        app:icon="@android:drawable/ic_input_add"
+        app:iconGravity="start" />
+
+    <TextView
+        android:id="@+id/emptyObservations"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:text="@string/msg_no_observations"
+        android:textAppearance="@style/TextAppearance.MHike.Body1"
+        android:textColor="@color/text_secondary"
+        android:gravity="center"
+        android:visibility="gone" />
+
+    <ListView
+        android:id="@+id/observationListView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="@color/divider"
+        android:dividerHeight="1dp" />
+</LinearLayout>

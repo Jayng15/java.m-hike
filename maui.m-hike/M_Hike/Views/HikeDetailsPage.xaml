@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="M_Hike.Views.HikeDetailsPage"
+             Title="Hike Details">
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="8">
+            <Label x:Name="NameLabel" FontAttributes="Bold" FontSize="20" />
+            <Label x:Name="LocationLabel" />
+            <Label x:Name="DateLabel" />
+            <Label x:Name="LengthLabel" />
+            <Label x:Name="DifficultyLabel" />
+            <Label x:Name="ParkingLabel" />
+            <Label x:Name="DescriptionLabel" />
+            <Label x:Name="Custom1Label" />
+            <Label x:Name="Custom2Label" />
+            <Button Text="Delete" Clicked="OnDeleteClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

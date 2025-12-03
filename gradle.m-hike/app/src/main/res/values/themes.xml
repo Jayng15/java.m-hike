@@ -1,0 +1,47 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme - Earth Tone Minimalist -->
+    <style name="Theme.MHike" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_dark</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Accent color. -->
+        <item name="colorAccent">@color/accent</item>
+
+        <!-- Background colors. -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <!-- Error color. -->
+        <item name="colorError">@color/error</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimary</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+
+        <!-- Ensure ActionBar doesn't overlay content -->
+        <item name="windowActionBarOverlay">false</item>
+
+        <!-- Text appearances. -->
+        <item name="textAppearanceHeadline1">@style/TextAppearance.MHike.Headline1</item>
+        <item name="textAppearanceHeadline2">@style/TextAppearance.MHike.Headline2</item>
+        <item name="textAppearanceHeadline3">@style/TextAppearance.MHike.Headline3</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.MHike.Body1</item>
+        <item name="textAppearanceBody2">@style/TextAppearance.MHike.Body2</item>
+        <item name="textAppearanceCaption">@style/TextAppearance.MHike.Caption</item>
+
+        <!-- Component styles. -->
+        <item name="materialButtonStyle">@style/Widget.MHike.Button</item>
+        <item name="textInputStyle">@style/Widget.MHike.TextInputLayout</item>
+        <item name="materialCardViewStyle">@style/Widget.MHike.CardView</item>
+    </style>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing Scale - Spacious for Minimalist Design -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+
+    <!-- Screen Padding -->
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="screen_padding_horizontal">20dp</dimen>
+    <dimen name="screen_padding_vertical">24dp</dimen>
+
+    <!-- Card Dimensions -->
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="card_margin">16dp</dimen>
+    <dimen name="card_margin_small">12dp</dimen>
+    <dimen name="card_corner_radius">0dp</dimen> <!-- Sharp corners -->
+    <dimen name="card_border_width">1dp</dimen>
+
+    <!-- Button Dimensions -->
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_height_small">48dp</dimen>
+    <dimen name="button_corner_radius">0dp</dimen> <!-- Sharp corners -->
+    <dimen name="button_padding_horizontal">24dp</dimen>
+    <dimen name="button_padding_vertical">16dp</dimen>
+    <dimen name="button_elevation">0dp</dimen> <!-- Flat design -->
+
+    <!-- Icon Dimensions -->
+    <dimen name="icon_size_small">20dp</dimen>
+    <dimen name="icon_size_medium">24dp</dimen>
+    <dimen name="icon_size_large">32dp</dimen>
+    <dimen name="icon_size_xlarge">48dp</dimen>
+
+    <!-- Touch Target -->
+    <dimen name="touch_target">48dp</dimen>
+    <dimen name="touch_target_large">56dp</dimen>
+
+    <!-- Input Fields -->
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="input_corner_radius">0dp</dimen>
+    <dimen name="input_padding_horizontal">16dp</dimen>
+    <dimen name="input_padding_vertical">16dp</dimen>
+
+    <!-- List Item -->
+    <dimen name="list_item_padding">16dp</dimen>
+    <dimen name="list_item_min_height">72dp</dimen>
+    <dimen name="list_item_spacing">12dp</dimen>
+
+    <!-- Elevation -->
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_low">2dp</dimen>
+    <dimen name="elevation_medium">4dp</dimen>
+    <dimen name="elevation_high">8dp</dimen>
+
+    <!-- Border & Stroke -->
+    <dimen name="border_width">1dp</dimen>
+    <dimen name="border_width_thick">2dp</dimen>
+    <dimen name="divider_height">1dp</dimen>
+
+    <!-- Badge -->
+    <dimen name="badge_padding_horizontal">12dp</dimen>
+    <dimen name="badge_padding_vertical">6dp</dimen>
+    <dimen name="badge_corner_radius">16dp</dimen> <!-- Rounded badges -->
+
+    <!-- FAB -->
+    <dimen name="fab_margin">20dp</dimen>
+    <dimen name="fab_size">56dp</dimen>
+
+    <!-- Image Dimensions -->
+    <dimen name="image_thumbnail">80dp</dimen>
+    <dimen name="image_preview">120dp</dimen>
+    <dimen name="image_hero_height">200dp</dimen>
+
+    <!-- Photo Display -->
+    <dimen name="photo_thumbnail_size">64dp</dimen> <!-- Small square for lists -->
+    <dimen name="photo_preview_height">180dp</dimen> <!-- Preview in forms -->
+    <dimen name="photo_hero_height">240dp</dimen> <!-- Large hero image -->
+    <dimen name="photo_corner_radius">8dp</dimen>
+    <dimen name="photo_thumbnail_corner_radius">4dp</dimen>
+    <dimen name="photo_placeholder_icon_size">48dp</dimen>
+</resources>

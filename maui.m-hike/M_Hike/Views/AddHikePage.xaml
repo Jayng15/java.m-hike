@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="M_Hike.Views.AddHikePage"
+             Title="Add Hike">
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="12">
+            <Entry x:Name="NameEntry" Placeholder="Name" />
+            <Entry x:Name="LocationEntry" Placeholder="Location" />
+            <Entry x:Name="DateEntry" Placeholder="Date (yyyy-mm-dd)" />
+            <Entry x:Name="LengthEntry" Placeholder="Length" />
+            <Picker x:Name="DifficultyPicker" Title="Difficulty">
+                <Picker.Items>
+                    <x:String>Easy</x:String>
+                    <x:String>Medium</x:String>
+                    <x:String>Hard</x:String>
+                </Picker.Items>
+            </Picker>
+            <Switch x:Name="ParkingSwitch" />
+            <Label Text="Parking available" />
+            <Editor x:Name="DescriptionEditor" Placeholder="Description" AutoSize="TextChanges" />
+            <Editor x:Name="Custom1Editor" Placeholder="Trail condition (optional)" AutoSize="TextChanges" />
+            <Editor x:Name="Custom2Editor" Placeholder="Gear/notes (optional)" AutoSize="TextChanges" />
+            <Button Text="Save" Clicked="OnSaveClicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
